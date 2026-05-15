@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Epilogue:wght@300;400;500&display=swap');
+
+:root {
+  --bg: #f5f2ec;
+  --surface: #edeae2;
+  --border: #d6d1c4;
+  --ink: #1a1814;
+  --ink-muted: #7a7670;
+  --accent: #c84b2f;
+  --accent-hover: #a83a22;
+  --accent-light: #f5e8e4;
+  --done: #5a8a6a;
+  --done-light: #e6f0e9;
+  --radius: 3px;
+  --shadow: 0 1px 3px rgba(26,24,20,0.08), 0 4px 16px rgba(26,24,20,0.04);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Epilogue', sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; }
+
+button {
+  font-family: 'Epilogue', sans-serif;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, textarea {
+  font-family: 'Epilogue', sans-serif;
+}
